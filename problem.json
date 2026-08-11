@@ -1,0 +1,10 @@
+{
+  "atlas_index": 222,
+  "title": "The Maya Collapse",
+  "category": "historia",
+  "source_url": "https://jonnymiller.co/terra-incognita",
+  "priority": "P2",
+  "priority_rationale": "Long-horizon prospect; scaffold only until a tractable instrument exists.",
+  "status": "prospective",
+  "evidence_boundary": "No empirical claim. This repo is a scaffold until an executable mechanism, source ledger, and falsifier exist."
+}
